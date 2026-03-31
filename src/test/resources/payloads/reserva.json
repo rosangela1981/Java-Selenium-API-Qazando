@@ -1,0 +1,11 @@
+{
+  "firstname" : "Rosangela",
+  "lastname" : "Nascimento",
+  "totalprice" : 111,
+  "depositpaid" : true,
+  "bookingdates" : {
+    "checkin" : "2024-10-07",
+    "checkout" : "2024-10-17"
+  },
+  "additionalneeds" : "Preciso de uma cama grande"
+}
